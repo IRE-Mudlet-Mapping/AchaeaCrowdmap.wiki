@@ -8,9 +8,17 @@ Not much is needed to upload a changed map to use for everyone. You will need:
 - a browser (You have one, because you can look at this page)
 - a changed map (This is what you want to upload, of course)
 - a github account (It's free and lets you collaborate with people in many things in addition to code)
+- a fork of the croadmap repository (This is a server side copy in which you can do changes at your whim. The changes won't affect anyone until pulled into the main repository.)
 
 You certainly have the first two. To get a Github account, simply sign up with the button at the top right:
+
 ![Sign up here](images/signup_button.png)
+
+To create your fork, go to https://github.com/IRE-Mudlet-Mapping/AchaeaCrowdmap and click on the `Fork` button at the top right:
+
+![Location of the fork button](images/fork_button.png)
+
+Note the URL to your copy of the repository, we will need it later. It should have the form of `https://github.com/<username>/AchaeaCrowdmap` with `<username>` being replaced by your github user name.
 
 After you have done this, you're ready to propose your update!
 
@@ -20,5 +28,24 @@ Proposing changes is done via something called `Pull Request`. Github uses that 
 
 A change in the context of the crowdmap contains of 3 parts:
 1. Uploading the changed map
-2. Summarizing the changes
-3. Updating the version file
+2. Creating the pull request
+3. Summarizing the changes
+4. Updating the version file
+
+### Uploading the changed map
+
+This is probably the most important step as it uploads the changed map data to github. For this, first export your map from mudlet with the command `map save custom` and rename that file to `map`. If you are on windows and get a warning about file endings, you can safely ignore it.
+
+Then log into your github account (if you haven't done so already) and go to `https://github.com/<username>/AchaeaCrowdmap/tree/gh-pages/Map` (`<username>` replaced by your github user name), which is a folder in your copy of the crowdmap repository.
+
+Press the `Upload files` button right above the file listing:
+
+![Location of the upload files button](images/upload_files.png)
+
+There you add your `map` file and wait for the upload to complete. In the `Commit changes` area below, make sure you tick the `Create a new branch for this commit and start a pull request.` button:
+
+![Create new branch ticked](images/commit_changes.png)
+
+The contents of the field that appears does not matter much, however it's good custom to choose a descriptive name, so you can remember what these changes were about later.
+
+Then click on `propose changes`.
