@@ -20,3 +20,13 @@ Queue
 
 |Mapper | Area |
 |-------|------|
+
+Administrators
+--------------
+
+The current individuals overseeing these rules and who are open for complaints.
+
+|In-game name | GitHub alias |
+|-------------|--------------|
+|Keneanung    |@keneanung    |
+|Vadimuses    |@vadi2        |
