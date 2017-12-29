@@ -28,5 +28,5 @@ The current individuals overseeing these rules and who are open for complaints.
 
 |In-game name | GitHub alias |
 |-------------|--------------|
-|Keneanung    |@keneanung    |
-|Vadimuses    |@vadi2        |
+|Keneanung    |[keneanung](https://github.com/keneanung)|
+|Vadimuses    |[vadi2](https://github.com/vadi2)|
