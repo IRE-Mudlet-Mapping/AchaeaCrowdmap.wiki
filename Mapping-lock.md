@@ -30,3 +30,4 @@ The current individuals overseeing these rules and who are open for complaints.
 |-------------|--------------|
 |Keneanung    |[keneanung](https://github.com/keneanung)|
 |Vadimuses    |[vadi2](https://github.com/vadi2)|
+|Qwindor      |[QwindorRousseau](https://github.com/QwindorRousseau)|
