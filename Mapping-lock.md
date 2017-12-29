@@ -20,6 +20,7 @@ Queue
 
 |Mapper | Area |
 |-------|------|
+|Ryldagh ([Zylvyn](https://github.com/Zylvyn))|Elemental Planes left over from Qwindor|
 
 Administrators
 --------------
