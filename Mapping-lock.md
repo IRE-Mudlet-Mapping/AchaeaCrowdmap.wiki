@@ -7,11 +7,11 @@ Rules
 - As a mapper, you are allowed to remove your own lock only. Non-admins removing foreign locks will be locked out of the crowdmapping process.
 - Make sure you are mapping with the latest map as the basis to avoid accidental removal of other people's work.
 - If you mapped and did not lock the map beforehand your changes can't be accepted.
-- Use your in-game name as mapper so you can be easily contacted.
+- Use your in-game name as mapper so you can be easily contacted and add your GitHub alias so we know it's you when you propose the update here-
 - You may enter into the queue (at last place) at any time.
 
-Current Mapper (area)
----------------------
+Current Mapper (area) - GitHub alias
+------------------------------------
 
 None
 
