@@ -21,6 +21,8 @@ Queue
 |Mapper | Area |
 |-------|------|
 |Ryldagh ([Zylvyn](https://github.com/Zylvyn))|Elemental Planes left over from Qwindor|
+|Rekhyr ([gilmoa](https://github.com/gilmoa))| Kuthalebak, Qerstead, Myrinia, Pri'alysh|
+
 
 Administrators
 --------------
