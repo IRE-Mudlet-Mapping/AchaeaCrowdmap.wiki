@@ -13,7 +13,7 @@ Rules
 Current Mapper (area) - GitHub alias
 ------------------------------------
 
-Qwindor (Yggdrasil) - [QwindorRousseau](https://github.com/QwindorRousseau)
+
 
 Queue
 -----
