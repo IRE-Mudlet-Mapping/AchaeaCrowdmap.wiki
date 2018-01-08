@@ -1,4 +1,4 @@
-Since there has been some confusion about who is currently mapping which region and maps are not mergeable at the moment, this page serves as an attempt to coordinate the mapping efforts.
+Since there has been some confusion about who is currently mapping which region and maps are not mergeable at the moment, this page serves as an attempt to coordinate the mapping efforts. Please also join the [Discord](https://discord.gg/PPUNnc3) so questions and communication can be done more easily.
 
 Rules
 -----
