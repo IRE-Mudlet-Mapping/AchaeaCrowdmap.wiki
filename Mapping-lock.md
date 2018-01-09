@@ -21,6 +21,7 @@ Queue
 |Mapper | Area |
 |-------|------|
 |Rekhyr ([gilmoa](https://github.com/gilmoa))| Kuthalebak, Qerstead, Myrinia, Pri'alysh|
+|Klendathu ([PapaGuacamole](https://github.com/PapaGuacamole))| Eastern, Northern, Western Stratospheres|
 
 
 Administrators
