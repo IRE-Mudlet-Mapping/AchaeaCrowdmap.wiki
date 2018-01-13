@@ -12,7 +12,6 @@ Rules
 
 Current Mapper (area) - GitHub alias
 ------------------------------------
-Ryldagh (Elemental Planes) - [Zylvyn](https://github.com/Zylvyn)
 Rekhyr (Kuthalebak, Qerstead, Myrinia, Pri'alysh) - [gilmoa](https://github.com/gilmoa)
 
 Queue
