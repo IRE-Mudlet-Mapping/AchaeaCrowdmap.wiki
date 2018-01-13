@@ -12,7 +12,7 @@ Rules
 
 Current Mapper (area) - GitHub alias
 ------------------------------------
-Rekhyr (Kuthalebak, Qerstead, Myrinia, Pri'alysh) - [gilmoa](https://github.com/gilmoa)
+|Klendathu ([PapaGuacamole](https://github.com/PapaGuacamole))| Eastern, Northern, Western Stratospheres|
 
 Queue
 -----
@@ -20,7 +20,6 @@ Queue
 |Mapper | Area |
 |-------|------|
 
-|Klendathu ([PapaGuacamole](https://github.com/PapaGuacamole))| Eastern, Northern, Western Stratospheres|
 
 
 Administrators
