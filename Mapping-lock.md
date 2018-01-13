@@ -13,14 +13,14 @@ Rules
 Current Mapper (area) - GitHub alias
 ------------------------------------
 Ryldagh (Elemental Planes) - [Zylvyn](https://github.com/Zylvyn)
-
+Rekhyr (Kuthalebak, Qerstead, Myrinia, Pri'alysh) - [gilmoa](https://github.com/gilmoa)
 
 Queue
 -----
 
 |Mapper | Area |
 |-------|------|
-|Rekhyr ([gilmoa](https://github.com/gilmoa))| Kuthalebak, Qerstead, Myrinia, Pri'alysh|
+
 |Klendathu ([PapaGuacamole](https://github.com/PapaGuacamole))| Eastern, Northern, Western Stratospheres|
 
 
