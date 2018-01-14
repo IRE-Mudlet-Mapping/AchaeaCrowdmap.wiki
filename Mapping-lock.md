@@ -12,7 +12,10 @@ Rules
 
 Current Mapper (area) - GitHub alias
 ------------------------------------
+
 |Klendathu ([PapaGuacamole](https://github.com/PapaGuacamole))| Eastern, Northern, Western Stratospheres|
+|---------------|---------------------------|
+
 
 Queue
 -----
