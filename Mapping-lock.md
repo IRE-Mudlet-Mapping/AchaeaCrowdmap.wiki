@@ -13,8 +13,8 @@ Rules
 Current Mapper (area) - GitHub alias
 ------------------------------------
 
-|It could be you!| ???|
-|---------------|---------------------------|
+|Qwindor|[QwindorRousseau](https://github.com/QwindorRousseau)|
+|Chenubian wings rooms and some misc city room updates along with room mark updates|
 
 
 Queue
