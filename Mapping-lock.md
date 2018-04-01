@@ -23,7 +23,7 @@ Queue
 |Mapper | Area |
 |-------|------|
 |[Rekhyr](https://github.com/gilmoa) | Hashan and Digsite of Discord|
-
+|[Klendathu](https://github.com/PapaGuacamole | Digsite of Waves + others|
 
 
 Administrators
