@@ -22,6 +22,7 @@ Queue
 
 |Mapper | Area |
 |-------|------|
+|[Rekhyr](https://github.com/gilmoa) | Hashan and Digsite of Discord|
 
 
 
