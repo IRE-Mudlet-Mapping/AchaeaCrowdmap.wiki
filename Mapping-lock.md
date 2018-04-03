@@ -15,15 +15,14 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | area|
 |-------------|--------------|-----|
-| Rekhyr.     | [Rekhyr](https://github.com/gilmoa) |  Hashan and Digsite of Discord|
+|[Klendathu](https://github.com/PapaGuacamole) | Digsite of Waves + others|
 
 Queue
 -----
 
 |Mapper | Area |
 |-------|------|
-|[Klendathu](https://github.com/PapaGuacamole) | Digsite of Waves + others|
-
+| Rekhyr.     | [Rekhyr](https://github.com/gilmoa) |  Digsite of Discord|
 
 Administrators
 --------------
