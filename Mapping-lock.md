@@ -13,16 +13,15 @@ Rules
 Current Mapper (area) - GitHub alias
 ------------------------------------
 
-|Qwindor|[QwindorRousseau](https://github.com/QwindorRousseau)|
-|Chenubian wings rooms and some misc city room updates along with room mark updates|
-
+|In-Game name | Github alias | area|
+|-------------|--------------|-----|
+| Rekhyr.     | [Rekhyr](https://github.com/gilmoa) |  Hashan and Digsite of Discord|
 
 Queue
 -----
 
 |Mapper | Area |
 |-------|------|
-|[Rekhyr](https://github.com/gilmoa) | Hashan and Digsite of Discord|
 |[Klendathu](https://github.com/PapaGuacamole) | Digsite of Waves + others|
 
 
