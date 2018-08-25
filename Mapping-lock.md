@@ -15,7 +15,6 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | area|
 |-------------|--------------|-----|
-|Qwindor|[QwindorRousseau](https://github.com/QwindorRousseau)|New meropis area and the Underworld remap|
 
 Queue
 -----
