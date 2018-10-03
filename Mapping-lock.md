@@ -15,6 +15,7 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | area|
 |-------------|--------------|-----|
+|Qwindor      |[QwindorRousseau](https://github.com/QwindorRousseau)|Shop updates, out of subs house, and massive wormhole overhaul|
 
 Queue
 -----
