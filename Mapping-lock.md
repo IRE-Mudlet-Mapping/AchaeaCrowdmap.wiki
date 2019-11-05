@@ -16,6 +16,7 @@ Current Mapper (area) - GitHub alias
 |In-Game name | Github alias | area   |
 |-------------|--------------|--------|
 |Thaisen|ryanstadther|Ziggurat
+
 Queue
 -----
 
