@@ -22,7 +22,7 @@ Queue
 
 |Mapper | Area |
 |-------|------|
-| None | -|
+| Lynara| Shops and Eleusis|
 
 Administrators
 --------------
