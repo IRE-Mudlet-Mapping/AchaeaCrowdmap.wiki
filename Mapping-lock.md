@@ -15,7 +15,7 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | area   |
 |-------------|--------------|--------|
-| Erikka|jannami#9286|Hashan|
+| Erikka| TheLastDarkthorne |Hashan|
 
 Queue
 -----
