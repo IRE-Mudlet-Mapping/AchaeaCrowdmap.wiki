@@ -15,14 +15,14 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | area   |
 |-------------|--------------|--------|
-| Lynara|PhoenixCodes|Shops and Eleusis|
+| Erikka|jannami#9286|Hashan|
 
 Queue
 -----
 
 |Mapper | Area |
 |-------|------|
-|Erikka|Hashan|
+|Lynara|Wormholes|
 
 Administrators
 --------------
