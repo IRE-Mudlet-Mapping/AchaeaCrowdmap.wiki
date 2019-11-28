@@ -22,7 +22,7 @@ Queue
 
 |Mapper | Area |
 |-------|------|
-|Erikka|TheLastDarkthorne|Hashan|
+|Erikka|Hashan|
 
 Administrators
 --------------
