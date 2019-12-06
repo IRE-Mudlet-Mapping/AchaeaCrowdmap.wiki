@@ -15,14 +15,14 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | area   |
 |-------------|--------------|--------|
-| Erikka| TheLastDarkthorne |Hashan|
+|  |  |  |
 
 Queue
 -----
 
-|Mapper | Area |
-|-------|------|
-|Lynara|Wormholes|
+|Mapper       | Github alias | area   |
+|-------------|--------------|--------|
+|Lynara| |Wormholes|
 
 Administrators
 --------------
