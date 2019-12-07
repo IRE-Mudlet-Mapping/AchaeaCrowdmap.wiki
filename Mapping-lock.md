@@ -15,14 +15,14 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | area   |
 |-------------|--------------|--------|
-|  |  |  |
+|Lynara | PhoenixCodes  | Wormholes |
 
 Queue
 -----
 
 |Mapper       | Github alias | area   |
 |-------------|--------------|--------|
-|Lynara| |Wormholes|
+|| ||
 
 Administrators
 --------------
