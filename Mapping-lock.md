@@ -13,16 +13,16 @@ Rules
 Current Mapper (area) - GitHub alias
 ------------------------------------
 
-|In-Game name | Github alias | area   |
+|In-Game name | Github alias | Area   |
 |-------------|--------------|--------|
 |Lynara | PhoenixCodes  | Wormholes |
 
 Queue
 -----
 
-|Mapper       | Github alias | area   |
+|Mapper       | Github alias | Area   |
 |-------------|--------------|--------|
-|| ||
+|Qwindor|[QwindorRousseau](https://github.com/QwindorRousseau)|Sixth circle of Nur and an OOS plot update|
 
 Administrators
 --------------
