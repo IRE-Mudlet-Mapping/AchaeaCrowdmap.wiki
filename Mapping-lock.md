@@ -23,6 +23,9 @@ Queue
 |Mapper       | Github alias | Area   |
 |-------------|--------------|--------|
 |Qwindor|[QwindorRousseau](https://github.com/QwindorRousseau)|Sixth circle of Nur and an OOS plot update|
+|Thaisen|ryanstadther|Converting to Map Features (see link below)
+
+https://wiki.mudlet.org/w/IRE_mapping_script#What_is_the_difference_between_a_room_mark_and_a_map_feature.3F
 
 Administrators
 --------------
