@@ -15,14 +15,14 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | Area   |
 |-------------|--------------|--------|
-|  |  |  |
+|Thaisen|ryanstadther|Converting to Features|
 
 Queue
 -----
 
 |Mapper       | Github alias | Area   |
 |-------------|--------------|--------|
-|Thaisen|ryanstadther|Converting to Map Features (see link below)
+||||
 
 https://wiki.mudlet.org/w/IRE_mapping_script#What_is_the_difference_between_a_room_mark_and_a_map_feature.3F
 
