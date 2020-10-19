@@ -15,7 +15,7 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | Area   |
 |-------------|--------------|--------|
-|thaisen|ryanstadther|dragon lair|
+|thaisen|ryanstadther|wormholes and shops|
 
 Queue
 -----
