@@ -15,7 +15,7 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | Area   |
 |-------------|--------------|--------|
-||||
+|Lynara|PhoenixCodes|Collar of Mannamot (special exits)|
 
 Queue
 -----
