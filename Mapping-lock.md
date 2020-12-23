@@ -22,7 +22,10 @@ Queue
 
 |Mapper       | Github alias | Area   |
 |-------------|--------------|--------|
-||||
+|thaisen|ryanstadther|Istarion|
+
+
+
 Administrators
 --------------
 
