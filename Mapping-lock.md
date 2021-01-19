@@ -22,7 +22,7 @@ Queue
 
 |Mapper       | Github alias | Area   |
 |-------------|--------------|--------|
-|thaisen|ryanstadther|Istarion|
+|thaisen|ryanstadther|Stone Forest Cleanup|
 
 
 
