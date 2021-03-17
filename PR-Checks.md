@@ -1,5 +1,6 @@
 When I check over the Pull Request you submit there are several key things I check for.
 * Layout of rooms (if any added or rooms moved around)
+* Wormholes should be defaulted to LOCKED
 * Making sure stockroom exits are deleted for player owned shops (Used the alias --delete known stockrooms-- to delete those down exits
 * Checking of room doors (not a big factor but does help out from time to time)
 * Verifying that special exits that should have been deleted with certain parts of the code do not get left in (this is mainly for eagle/atavian wings as there are problems from time to time where they persist by accident. Check with alias --spe list say duan-- if you see any in there those need to be manually deleted)
