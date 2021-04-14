@@ -55,7 +55,7 @@ Press the `Upload files` button right above the file listing:
 
 There are four files that need to be uploaded/changed:
 1. The binary map file
-2. The JSON map file
+2. The JSON map file (save both with `map save all map`)
 3. The changelog (add a short description of change)
 4. The version (increment by 1)
 
