@@ -10,7 +10,7 @@ Here is the standard list which I enforce:
 *   ashtan                 436
 *   catacombs              36697
 *   cyrene                 6298
-*   delos                  1180
+*   delos                  1181
 *   dun                    3886
 *   eleusis                6738
 *   excrucio               8121
