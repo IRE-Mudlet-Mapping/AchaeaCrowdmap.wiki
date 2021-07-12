@@ -15,7 +15,7 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | Area   |
 |-------------|--------------|--------|
-| Thaisen | ThaisenLV| Mostly Meropis|
+| Thaisen | ThaisenLV| Nish|
 
 Queue
 -----
