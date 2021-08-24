@@ -54,3 +54,4 @@ Here is the standard list which I enforce:
 *   uw                     14594
 *   wegava                 33127
 *   yggdrasil              54133
+*   yudhi                  5918
