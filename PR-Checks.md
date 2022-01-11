@@ -9,7 +9,7 @@ Items in ***BOLD** are automatically checked by 'danger' when a new pull request
 
 1. ***Make sure all AREAS are UNLOCKED by default.**
 
-1. ***Making sure stockroom exits are deleted for shops (Use ALAIS "deleted known stockrooms")**
+1. ***Making sure stockroom exits are deleted for shops (Use alias DELETE KNOWN STOCKROOMS)**
 
 1. ***Verifying that special exits that should have been deleted with certain parts of the code do not get left in (this is mainly for wings as there are problems from time to time where they persist by accident. Check with alias SPE LIST SAY DUAN**
 
