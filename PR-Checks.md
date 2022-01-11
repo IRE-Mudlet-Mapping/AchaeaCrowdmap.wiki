@@ -1,4 +1,4 @@
-When a new Pull Request is submitted these are the things we review. 
+When a new Pull Request is submitted these are the things we review.<br>
 Items in ***BOLD** are automatically checked by 'danger' when a new pull request is opened.
 
 1. Layout of rooms (if any added/deleted or rooms moved around)
