@@ -15,7 +15,6 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | Area    |
 |-------------|--------------|---------|
- Tahquil      | SlyViolin.   | LHG(new)|
 
 
 Queue
