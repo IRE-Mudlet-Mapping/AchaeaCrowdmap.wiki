@@ -53,12 +53,11 @@ Press the `Upload files` button right above the file listing:
 
 ![Location of the upload files button](images/upload_files.png)
 
-There are four files that need to be uploaded/changed:
+There are three files that need to be uploaded/changed:
 1. The binary map file
-2. The JSON map file (save both with `map save all map`)
-3. The changelog (add a short description of change)
-4. The version (increment by 1)
+2. The changelog (add a short description of change)
+3. The version (increment by 1)
 
-Once you have completed these four changes you can commit your pull request to the main branch.
+Once you have completed these three changes you can commit your pull request to the main branch.
 
 ![Create new branch ticked](images/commit_changes.png)
