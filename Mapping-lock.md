@@ -15,6 +15,7 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | Area    |
 |-------------|--------------|---------|
+|Tahqui       | SLyviolin    | Inner Aster Town/Bolderihm/Gen. Fixes.
 
 
 Queue
