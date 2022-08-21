@@ -15,15 +15,14 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | Area    |
 |-------------|--------------|---------|
-|Tahquil       | Slyviolin    | Inner Aster Town/Bolderihm/Gen. Fixes.
+|Grandue      | grandue1986  |Ashtan/Unnamed Fortress
 
 
 Queue
 -----
 |Mapper       | Github alias | Area   |
 |-------------|--------------|--------|
-|Grandue      | grandue1986  |Ashtan/Unnamed Fortress
-|Tahquil      |Sly_Violin    |Aster Keep, Wormhole updates
+|Tahquil      |Sly_Violin    |Aster Keep, Wormhole updates, Hashan rubble weighting
 
 
 Administrators
