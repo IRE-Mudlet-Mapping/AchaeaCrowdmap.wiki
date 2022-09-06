@@ -22,7 +22,7 @@ Queue
 -----
 |Mapper       | Github alias | Area   |
 |-------------|--------------|--------|
-|Tahquil      |Sly_Violin    |Aster Keep, Wormhole updates, Hashan rubble weighting
+|Tahquil      |Sly_Violin    |Aster Keep, Wormhole updates, Divine Festival grounds
 
 
 Administrators
