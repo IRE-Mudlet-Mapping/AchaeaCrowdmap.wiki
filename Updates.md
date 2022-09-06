@@ -45,9 +45,9 @@ There are three basic steps to making crowdmap changes:
 
 This is probably the most important step as it uploads the changed map data to github. The easiest way to export the map after you have made changes is to use the command **map save all map**, this will save the map in your map folder of your Mudlet profile.
 
-There are two versions of the map you will need to upload into your pull request: the **binary map file** and the **JSON map file**.
+You will need to upload the **binary map file** into your pull request.
 
-After you have your map files, log into your github account (if you haven't done so already) and go to `https://github.com/<username>/AchaeaCrowdmap/tree/development/Map` (`<username>` replaced by your github user name), which is a folder in your fork of the crowdmap repository.
+After you have your map file, log into your github account (if you haven't done so already) and go to `https://github.com/<username>/AchaeaCrowdmap/tree/development/Map` (`<username>` replaced by your github user name), which is a folder in your fork of the crowdmap repository.
 
 Press the `Upload files` button right above the file listing:
 
