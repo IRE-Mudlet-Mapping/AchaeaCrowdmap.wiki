@@ -15,14 +15,14 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | Area    |
 |-------------|--------------|---------|
-|Grandue      | grandue1986  |Ashtan/Unnamed Fortress
+|Tahquil      |SlyVioin      |Creville add on |
 
 
 Queue
 -----
 |Mapper       | Github alias | Area   |
 |-------------|--------------|--------|
-|Tahquil      |Sly_Violin    |Aster Keep, Wormhole updates, Divine Festival grounds
+
 
 
 Administrators
