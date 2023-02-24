@@ -15,7 +15,7 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | Area    |
 |-------------|--------------|---------|
-|Tahquil      |SlyVioin      |Creville add on |
+|Carte      |SlyVioin      |New Jaru rooms and Shop Updates |
 
 
 Queue
