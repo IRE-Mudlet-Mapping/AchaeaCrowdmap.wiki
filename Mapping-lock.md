@@ -23,6 +23,7 @@ Queue
 -----
 |Mapper       | Github alias | Area   |
 |-------------|--------------|--------|
+| Argwin      | EatyMeatyYum | Bog of Ashtan |
 
 
 
