@@ -15,15 +15,14 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | Area    |
 |-------------|--------------|---------|
-|Carte      |SlyVioin      |New Jaru rooms and Shop Updates |
-|Erikka      |TheLastDarkthorne      |New Eleusis Rooms |
+|             |              |         |
 
 
 Queue
 -----
 |Mapper       | Github alias | Area   |
 |-------------|--------------|--------|
-| Argwin      | EatyMeatyYum | Bog of Ashtan |
+|             |              |        |
 
 
 
