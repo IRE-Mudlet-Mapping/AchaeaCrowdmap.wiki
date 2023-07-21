@@ -22,7 +22,7 @@ Queue
 -----
 |Mapper       | Github alias | Area   |
 |-------------|--------------|--------|
-|             |              |        |
+| Carte           | SlyViolin             | Little updates to areas and city shops       |
 
 
 
