@@ -15,14 +15,14 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | Area    |
 |-------------|--------------|---------|
-|ItsAeowynn             | ItsAeowynn             |Targossas         |
+|Carte            | SLyViolin             |Updates and alterations        |
 
 
 Queue
 -----
 |Mapper       | Github alias | Area   |
 |-------------|--------------|--------|
-| Carte           | SlyViolin             | Little updates to areas and city shops       |
+| Tahquil           | SlyViolin             | sweltering wastelands (Inferno)       |
 
 
 
