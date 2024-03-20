@@ -16,6 +16,7 @@ Current Mapper (area) - GitHub alias
 |In-Game name | Github alias | Area    |
 |-------------|--------------|---------|
 |Argwin |Eatymeatyyum |Wormholes |
+|Inki | suiziide | Wavel foray|
 
 
 Queue
