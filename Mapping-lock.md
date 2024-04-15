@@ -15,7 +15,7 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | Area    |
 |-------------|--------------|---------|
-Tahquil/Carte  SlyViolin shops and general updates
+Tahquil/Carte  |SlyViolin | shops and general updates
 
 Queue
 -----
