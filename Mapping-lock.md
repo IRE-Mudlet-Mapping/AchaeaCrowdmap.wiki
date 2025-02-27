@@ -22,6 +22,7 @@ Queue
 |Mapper       | Github alias | Area   |
 |-------------|--------------|--------|
 | Utianima    | robaxelsen   | subdivision home |
+| Erikka      | TheLastDarkthorne | shop updates, ashtan entrance, delos and eleusis updates |
 
 
 
