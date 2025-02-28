@@ -15,7 +15,7 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | Area    |
 |-------------|--------------|---------|
-| Erikka      | TheLastDarkthorne | shop updates, ashtan entrance, delos and eleusis updates |
+| Erikka      | TheLastDarkthorne | shop updates, ashtan entrance, delos, narcisse and eleusis updates |
 
 Queue
 -----
