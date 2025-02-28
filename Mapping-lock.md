@@ -15,14 +15,14 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | Area    |
 |-------------|--------------|---------|
-| Tahquil/Carte| Slyviolin|shop and room name changes |
+| Erikka      | TheLastDarkthorne | shop updates, ashtan entrance, delos and eleusis updates |
 
 Queue
 -----
 |Mapper       | Github alias | Area   |
 |-------------|--------------|--------|
-| Utianima    | robaxelsen   | subdivision home |
-| Erikka      | TheLastDarkthorne | shop updates, ashtan entrance, delos and eleusis updates |
+| | | |
+
 
 
 
