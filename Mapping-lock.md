@@ -15,7 +15,7 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | Area    |
 |-------------|--------------|---------|
-| Tahquil/Carte   | SlyViolin | shop updates, Narcisse: the dryads return, barrow foray |
+|   |  |  |
 
 Queue
 -----
