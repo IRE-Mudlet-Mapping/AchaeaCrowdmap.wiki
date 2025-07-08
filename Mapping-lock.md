@@ -21,7 +21,7 @@ Queue
 -----
 |Mapper       | Github alias | Area   |
 |-------------|--------------|--------|
-| | | |
+| Aeowynn     | Aeowynn      | Targossas Gauntlet|
 
 
 
