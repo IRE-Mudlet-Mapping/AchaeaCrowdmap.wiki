@@ -21,7 +21,7 @@ Queue
 -----
 |Mapper       | Github alias | Area   |
 |-------------|--------------|--------|
-|  |
+|Carte/Tahquil | SlyViolin | meteor damage, shop, fringes, nene and Oura temples | 
 
 
 
