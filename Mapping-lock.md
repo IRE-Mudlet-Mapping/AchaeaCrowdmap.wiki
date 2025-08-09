@@ -15,13 +15,13 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | Area    |
 |-------------|--------------|---------|
-| Aeowynn | ItsAeowynn | Targossas Gauntlet |
+
 
 Queue
 -----
 |Mapper       | Github alias | Area   |
 |-------------|--------------|--------|
-|Carte/Tahquil | SlyViolin | meteor damage, shop, fringes, nene and Oura temples | 
+
 
 
 
