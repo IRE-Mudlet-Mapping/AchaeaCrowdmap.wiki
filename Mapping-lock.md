@@ -15,6 +15,8 @@ Current Mapper (area) - GitHub alias
 
 |In-Game name | Github alias | Area    |
 |-------------|--------------|---------|
+| Annase      |[Memerlin](https://github.com/Memerlin)| Temple of the Messenger |
+| Annase      |[Memerlin](https://github.com/Memerlin)|the endless path of memories|
 
 
 Queue
