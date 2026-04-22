@@ -23,7 +23,7 @@ Queue
 -----
 |Mapper       | Github alias | Area   |
 |-------------|--------------|--------|
-Tahquil/Carte |SlyViolin |Shop update, uphimmin, new restoration, Reattaching former temples, hashan update, azdun update
+
 
 
 
