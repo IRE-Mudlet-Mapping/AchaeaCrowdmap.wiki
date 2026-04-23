@@ -23,6 +23,8 @@ Queue
 -----
 |Mapper       | Github alias | Area   |
 |-------------|--------------|--------|
+| Aeowynn     |[ItsAeowynn](https://github.com/ItsAeowynn)| Memory of Creville |
+| Aeowynn     |[ItsAeowynn](https://github.com/ItsAeowynn)| Banazir Estate, Al Qalat |
 
 
 
