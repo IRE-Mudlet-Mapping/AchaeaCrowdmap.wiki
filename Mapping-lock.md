@@ -24,7 +24,7 @@ Queue
 |Mapper       | Github alias | Area   |
 |-------------|--------------|--------|
 | Aeowynn     |[ItsAeowynn](https://github.com/ItsAeowynn)| Memory of Creville |
-| Aeowynn     |[ItsAeowynn](https://github.com/ItsAeowynn)| Banazir Estate, Al Qalat |
+| Aeowynn     |[ItsAeowynn](https://github.com/ItsAeowynn)| Banazir Estate, Al Qalat entry, Targossas Culture Housing |
 
 
 
