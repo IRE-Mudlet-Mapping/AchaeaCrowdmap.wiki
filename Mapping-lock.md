@@ -13,18 +13,14 @@ Rules
 Current Mapper (area) - GitHub alias
 ------------------------------------
 
-|In-Game name | Github alias | Area    |
-|-------------|--------------|---------|
-| Annase      |[Memerlin](https://github.com/Memerlin)| Temple of the Messenger |
-| Annase      |[Memerlin](https://github.com/Memerlin)|the endless path of memories|
+|In-Game name | Github alias | Discord Name | Area    |
+|-------------|--------------|--------------|---------|
 
 
 Queue
 -----
-|Mapper       | Github alias | Area   |
-|-------------|--------------|--------|
-| Aeowynn     |[ItsAeowynn](https://github.com/ItsAeowynn)| Memory of Creville |
-| Aeowynn     |[ItsAeowynn](https://github.com/ItsAeowynn)| Banazir Estate, Al Qalat entry, Targossas Culture Housing |
+|In-Game name | Github alias | Discord Name | Area    |
+|-------------|--------------|--------------|---------|
 
 
 
